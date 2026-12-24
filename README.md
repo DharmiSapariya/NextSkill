@@ -324,6 +324,12 @@ python3 train_salary_model.py
 pytest -v
 ```
 
+To check the Next.js alias without a database, run `python3 audit_nextjs.py`
+from `backend/`. It compares matches with and without the word “next” on the
+same descriptions from The [Jobs API](https://thejobsapi.com/) daily sample
+of 500 US postings. The optional check needs no key, prints aggregate counts
+and keeps the sample out of the India pipeline and dashboard.
+
 </details>
 
 <details>
