@@ -60,7 +60,7 @@ TAXONOMY_REGISTRY: List[SkillDefinition] = [
     SkillDefinition("React", "Frameworks", ("reactjs", "react.js")),
     SkillDefinition("Angular", "Frameworks", ("angularjs", "angular.js", "angular2+")),
     SkillDefinition("Vue", "Frameworks", ("vuejs", "vue.js", "vue3")),
-    SkillDefinition("Next.js", "Frameworks", ("nextjs", "next")),
+    SkillDefinition("Next.js", "Frameworks", ("nextjs",)),
     SkillDefinition("Node.js", "Frameworks", ("nodejs", "node")),
     SkillDefinition("Django", "Frameworks", ("django-rest-framework", "drf")),
     SkillDefinition("Flask", "Frameworks"),
